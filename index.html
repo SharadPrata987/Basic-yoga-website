@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titan Fitness | Modern Gym, Yoga & Stretching</title>
+    <meta name="description"
+        content="Titan Fitness offers premium gym training, expert yoga sessions, and dedicated stretching programs. Achieve your fitness goals with our state-of-the-art facilities and elite trainers.">
+    <meta name="keywords"
+        content="gym training, yoga classes, stretching exercises, fitness center, personal trainer, bodybuilding, wellness">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">TITAN<span>FITNESS</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#training" class="nav-link">Training</a></li>
+                <li><a href="#yoga" class="nav-link">Yoga</a></li>
+                <li><a href="#stretching" class="nav-link">Stretching</a></li>
+                <li><a href="#contact" class="btn-primary">Join Now</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-content">
+                <h1 class="reveal">UNLEASH YOUR <span>POTENTIAL</span></h1>
+                <p class="reveal">Experience the pinnacle of fitness with our modern training techniques, zen yoga
+                    sessions, and recover better with specialized stretching.</p>
+                <div class="hero-btns reveal">
+                    <a href="#training" class="btn-primary-lg">Start Training</a>
+                    <a href="#yoga" class="btn-secondary-lg">Explore Yoga</a>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <span>Scroll to explore</span>
+                <i class="ph ph-arrow-down"></i>
+            </div>
+        </section>
+
+        <!-- Training Section -->
+        <section id="training" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">GYM <span>TRAINING</span></h2>
+                    <p class="section-subtitle">High-intensity strength and conditioning tailored for your goals.</p>
+                </div>
+                <div class="grid categories-grid">
+                    <div class="card glass category-card">
+                        <i class="ph ph-barbell"></i>
+                        <h3>Strength</h3>
+                        <p>Build explosive power and muscle endurance with our advanced equipment.</p>
+                    </div>
+                    <div class="card glass category-card">
+                        <i class="ph ph-lightning"></i>
+                        <h3>Cardio</h3>
+                        <p>Boost your cardiovascular health with our high-tech treadmill and cycling zones.</p>
+                    </div>
+                    <div class="card glass category-card">
+                        <i class="ph ph-heartbeat"></i>
+                        <h3>Endurance</h3>
+                        <p>Long-form conditioning to prepare your body for any challenge.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Yoga Section -->
+        <section id="yoga" class="section yoga-section">
+            <div class="container grid yoga-layout">
+                <div class="yoga-image-container reveal">
+                    <div class="yoga-img glass"></div>
+                </div>
+                <div class="yoga-content reveal">
+                    <h2 class="section-title">MINDFUL <span>YOGA</span></h2>
+                    <p>Find your inner balance and flexibility. Our yoga sessions combine ancient traditions with modern
+                        mindfulness techniques.</p>
+                    <ul class="check-list">
+                        <li><i class="ph ph-check-circle"></i> Vinyasa Flow Sessions</li>
+                        <li><i class="ph ph-check-circle"></i> Hatha Yoga Foundations</li>
+                        <li><i class="ph ph-check-circle"></i> Meditation & Breathing</li>
+                    </ul>
+                    <a href="#contact" class="btn-secondary">View Schedule</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stretching Section -->
+        <section id="stretching" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">ELITE <span>STRETCHING</span></h2>
+                    <p class="section-subtitle">Recover faster and prevent injuries with specialized mobility work.</p>
+                </div>
+                <div class="stretching-grid">
+                    <div class="stretch-item glass">
+                        <div class="stretch-icon"><i class="ph ph-person-simple-walk"></i></div>
+                        <div>
+                            <h4>Dynamic Mobility</h4>
+                            <p>Improve range of motion for athletic performance.</p>
+                        </div>
+                    </div>
+                    <div class="stretch-item glass">
+                        <div class="stretch-icon"><i class="ph ph-leaf"></i></div>
+                        <div>
+                            <h4>Recovery Flow</h4>
+                            <p>Gentle routines to soothe muscles after heavy lifting.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container card glass contact-wrapper">
+                <div class="contact-header">
+                    <h2>READY TO TRANSFORM?</h2>
+                    <p>Join the Titan Fitness community today and get your first week free.</p>
+                </div>
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <select required>
+                        <option value="">Select Interested Program</option>
+                        <option value="gym">Gym Training</option>
+                        <option value="yoga">Yoga</option>
+                        <option value="stretching">Stretching</option>
+                    </select>
+                    <button type="submit" class="btn-primary-block">Start Your Journey</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Titan Fitness. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
